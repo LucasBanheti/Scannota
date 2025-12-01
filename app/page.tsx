@@ -28,8 +28,8 @@ import { getTemplates, saveTemplate, updateTemplate, deleteTemplate } from '@/li
 import type { AnalysisResult, GeneratorData, AIModel, Template } from '@/types';
 
 // UI Components
-const Card = ({ children, className = '' }: { children: React.ReactNode; className?: string }) => (
-  <div className={`bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden ${className}`}>
+const Card = ({ children, className = '', ...props }: { children: React.ReactNode; className?: string } & React.HTMLAttributes<HTMLDivElement>) => (
+  <div className={`bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden ${className}`} {...props}>
     {children}
   </div>
 );
